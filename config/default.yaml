@@ -1,0 +1,17 @@
+# Image Gen Skill 默认配置
+# API配置 - 建议使用环境变量DMXAPI_KEY
+api_key: ""  # 留空，使用环境变量
+api_url: ""
+
+# 默认生成参数
+default_model: "gpt-image-2"
+default_size: "1024x1024"
+default_quality: "high"
+default_format: "png"
+
+# 输出配置
+output_dir: "./output"
+
+# 请求配置
+timeout: 300  # 秒
+max_retries: 3
